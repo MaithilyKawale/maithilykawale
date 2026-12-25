@@ -3,11 +3,11 @@
 <h3 align="center">💻 Building | 📚 Learning | 🚀 Creating</h3>
 
 <p align="center">
-  <a href="https://maithsportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-FF69B4?style=for-the-badge&logoColor=white" alt="Portfolio"/>
-  </a>
   <a href="https://github.com/MaithilyKawale">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/maithilykawale">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
@@ -84,8 +84,8 @@
   <a href="https://github.com/MaithilyKawale">
     <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <a href="https://maithsportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Me-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <a href="https://www.linkedin.com/in/maithilykawale">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
