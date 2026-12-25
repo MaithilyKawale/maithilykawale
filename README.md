@@ -41,21 +41,9 @@
   <img width="85%" src="https://github-readme-activity-graph.vercel.app/graph?username=MaithilyKawale&bg_color=0D0620&color=E9D5FF&line=C084FC&point=FF4FD8&area=true&hide_border=true" />
 </div>
 
-<h2 align="center">🌌 My 3D Contribution World</h2>
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph" />
-</div>
-
-<p align="center"><i>The 3D contribution graphic is generated automatically by GitHub Actions.</i></p>
-
 <h2 align="center">💌 Let's Connect</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/maithilykawale">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <br/><br/>
   <a href="https://maithsportfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-FF4FD8?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
