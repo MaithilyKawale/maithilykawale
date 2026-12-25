@@ -1,88 +1,67 @@
-<h1 align="center">✨ Hey there, I'm Maithily Kawale! ✨</h1>
+<div align="center">
 
-<h3 align="center">💻 Building | 📚 Learning | 🚀 Creating</h3>
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:12002F,50:6A00F5,100:FF4FD8&text=Maithily%20Kawale&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20%7C%20Learning%20%7C%20Creating&descAlignY=60&animation=twinkling" width="100%" />
 
-### 🌷 About Me
+<a href="https://www.linkedin.com/in/maithilykawale">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/MaithilyKawale">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-🎓 B.Tech student in **Artificial Intelligence Engineering**  
-💡 Passionate about building creative and practical tech solutions.  
-💻 Exploring **Web Development, AI/ML, and Data Analytics**.  
-🌱 Always learning, experimenting, and improving through projects.  
-✨ I believe in learning by building!
+</div>
 
----
-
-### 🛠️ Tech Stack & Tools
-
-**👩‍💻 Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**🎨 Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**⚙️ Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**🤖 AI & Data**
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F61?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-00A98F?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**🔧 Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
----
-
-### 🚀 What You'll Find Here
-
-🌐 **Web Development** – Websites and full-stack applications.  
-📊 **Data Analytics** – Data-driven projects and dashboards.  
-🤖 **AI & Machine Learning** – Experiments and intelligent applications.  
-💡 **Creative Projects** – Ideas turned into practical solutions.
-
----
-
-### 🌐 Explore My Portfolio
+<h2 align="center">🌸 About Me</h2>
 
 <p align="center">
-  <a href="https://maithsportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/✨_Explore_My_Work-ff69b4?style=for-the-badge&logo=netlify&logoColor=white" alt="Explore Portfolio"/>
-  </a>
+  🎓 B.Tech student in <b>Artificial Intelligence Engineering</b><br/>
+  💡 Interested in Web Development, AI/ML, and Data Analytics<br/>
+  🚀 I enjoy turning ideas into practical projects and learning by building.
 </p>
 
-### 💌 Let's Connect!
+<h2 align="center">✨ My Tech Universe</h2>
 
-<p align="center">
-  <a href="https://github.com/MaithilyKawale">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark&perline=7" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge&logo=brains&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-9B59B6?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-FF4FD8?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</div>
+
+<h2 align="center">🪄 A Little More About My GitHub</h2>
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MaithilyKawale&show_icons=true&hide_border=true&bg_color=0D0620&title_color=E879F9&icon_color=A78BFA&text_color=F3E8FF&ring_color=E879F9" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=MaithilyKawale&hide_border=true&background=0D0620&ring=E879F9&fire=FF4FD8&currStreakLabel=E879F9&sideLabels=F3E8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B8A9D9" />
+</div>
+
+<div align="center">
+  <img width="85%" src="https://github-readme-activity-graph.vercel.app/graph?username=MaithilyKawale&bg_color=0D0620&color=E9D5FF&line=C084FC&point=FF4FD8&area=true&hide_border=true" />
+</div>
+
+<h2 align="center">🌌 My 3D Contribution World</h2>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph" />
+</div>
+
+<p align="center"><i>The 3D contribution graphic is generated automatically by GitHub Actions.</i></p>
+
+<h2 align="center">💌 Let's Connect</h2>
+
+<div align="center">
   <a href="https://www.linkedin.com/in/maithilykawale">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-</p>
+  <br/><br/>
+  <a href="https://maithsportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-FF4FD8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</div>
 
----
-
-<p align="center">
-  🌸 <i>"Dream. Build. Learn. Repeat."</i> 🌸
-  <br/>
-  ⭐ Thanks for visiting my profile! Have a great day! ⭐
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FD8,50:6A00F5,100:12002F&height=120&section=footer" width="100%" />
+  <h3>🌷 Dream. Build. Learn. Repeat. 🌷</h3>
+</div>
