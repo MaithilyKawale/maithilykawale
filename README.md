@@ -1,16 +1,6 @@
 <h1 align="center">✨ Hey there, I'm Maithily Kawale! ✨</h1>
 
 <h3 align="center">💻 Building | 📚 Learning | 🚀 Creating</h3>
-
-<p align="center">
-  <a href="https://github.com/MaithilyKawale">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/maithilykawale">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
 ---
 
 ### 🌷 About Me
